@@ -317,6 +317,8 @@ void PrintJob::process(Ctl &ctl)
     params.auto_offset_cali     = this->auto_offset_cali;
     params.extruder_cali_manual_mode = this->extruder_cali_manual_mode;
     params.task_ext_change_assist = this->task_ext_change_assist;
+    const auto printer_agent  = m_agent ? m_agent->get_printer_agent() : nullptr;
+    const std::string agent_id = printer_agent ? printer_agent->get_agent_info().id : std::string{};
     if (agent_id == "qidi") {
         params.extra_options = nlohmann::json{{"enable_polar_cooler", this->task_enable_polar_cooler}}.dump();
     }
