@@ -137,7 +137,7 @@ private:
                                     const std::string& type,
                                     const std::string& setting_id) const;
     bool fetch_filament_dict(const std::string& base_url, const std::string& api_key, QidiFilamentDict& dict, std::string& error) const;
-    std::string normalize_filament_type(const std::string& filament_type);
+    static std::string normalize_filament_type(const std::string& filament_type);
     bool set_timelapse_enabled(bool enabled) const;
     int  current_loaded_qidi_slot() const;
 
