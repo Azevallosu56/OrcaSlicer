@@ -6,6 +6,7 @@ on:
     branches:
       - v2.5.0-elegoo-canvas
       - v2.5.4-elegoo-canvas
+      - v2.5.4-elegoo-canvas-exitfix
       - v2.5.4-elegoo-qidi
 
 permissions:
